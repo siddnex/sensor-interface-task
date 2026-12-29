@@ -1,0 +1,28 @@
+=== practice-data.csv ===
+Row 2 (SAMPLE-0001): PASS | voltage=42.0V | threshold=60.0V | over=False
+Row 3 (SAMPLE-0002): PASS | current=14.0A | threshold=57.0A | over=False
+Row 4 (SAMPLE-0003): PASS | temperature=71.0C | threshold=56.0C | over=True
+Row 5 (SAMPLE-0004): PASS | voltage=87.0V | threshold=48.0V | over=True
+Row 6 (SAMPLE-0005): PASS | temperature=17.0C | threshold=48.0C | over=False
+Row 7 (SAMPLE-0006): PASS | temperature=25.0C | threshold=57.0C | over=False
+Row 8 (SAMPLE-0007): PASS | temperature=82.0C | threshold=59.0C | over=True
+Row 9 (SAMPLE-0008): PASS | current=59.0A | threshold=42.0A | over=True
+Row 10 (SAMPLE-0009): PASS | voltage=73.0V | threshold=50.0V | over=True
+Row 11 (SAMPLE-0010): PASS | current=22.0A | threshold=40.0A | over=False
+Row 12 (SAMPLE-0011): PASS | voltage=36.0V | threshold=51.0V | over=False
+Row 13 (SAMPLE-0012): PASS | voltage=74.0V | threshold=57.0V | over=True
+Row 14 (SAMPLE-0013): PASS | current=9.0A | threshold=57.0A | over=False
+Row 15 (SAMPLE-0014): PASS | voltage=56.0V | threshold=51.0V | over=True
+Row 16 (SAMPLE-0015): PASS | temperature=73.0C | threshold=40.0C | over=True
+Row 17 (SAMPLE-0016): PASS | voltage=19.0V | threshold=54.0V | over=False
+Row 18 (SAMPLE-0017): PASS | temperature=6.0C | threshold=41.0C | over=False
+Row 19 (SAMPLE-0018): PASS | current=72.0A | threshold=51.0A | over=True
+Row 20 (SAMPLE-0019): PASS | temperature=54.0C | threshold=53.0C | over=True
+Row 21 (SAMPLE-0020): PASS | voltage=26.0V | threshold=52.0V | over=False
+Row 22 (SAMPLE-0021): PASS | temperature=92.0C | threshold=52.0C | over=True
+Row 23 (SAMPLE-0022): PASS | current=35.0A | threshold=50.0A | over=False
+Row 24 (SAMPLE-0023): PASS | current=52.0A | threshold=41.0A | over=True
+Row 25 (SAMPLE-0024): PASS | temperature=85.0C | threshold=52.0C | over=True
+=== synthetic-data.csv ===
+Row 2 (SYNTH-0001): PASS | current=57.0A | threshold=57.0A | over=False
+Row 3 (SYNTH-0002): REJECTED -> bad_sensor, bad_status, bad_number
